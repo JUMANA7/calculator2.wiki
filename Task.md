@@ -8,3 +8,10 @@ This section will inform the user of the essential things to have before startin
 This part will display the steps in details  that the user need to follow to achieve the desired result. this will ensure that the user is looking to understandable details to preform.
 
 - adding images after every step will enhance the understanding to the user
+# Result
+This section will provide information about the expected result should appear after following the steps .
+
+# Example 
+This sections shows in (Tables) how are the steps are performed on examples and showing the desired result 
+
+- inserting a table here with the examples and the results
